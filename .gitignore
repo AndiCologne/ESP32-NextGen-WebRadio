@@ -1,0 +1,10 @@
+# Drittinhalte aus dem Original-Blogbeitrag (Urheberrecht AZ-Delivery / Autor) – nicht veröffentlichen
+Internetradio.pdf
+schaltung.png
+schaltung_v1_*.webp
+# Build / Editor
+build/
+*.bin
+*.elf
+.vscode/
+__pycache__/
